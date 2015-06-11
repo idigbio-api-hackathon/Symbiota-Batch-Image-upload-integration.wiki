@@ -1,0 +1,1 @@
+The files in the Symbiota repository that are included in this development are: http://sourceforge.net/p/symbiota/code/HEAD/tree/trunk/classes/SpecProcessorManager.php, http://sourceforge.net/p/symbiota/code/HEAD/tree/trunk/collections/specprocessor/index.php, and http://sourceforge.net/p/symbiota/code/HEAD/tree/trunk/collections/specprocessor/imageprocessor.php
